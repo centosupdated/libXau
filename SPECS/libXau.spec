@@ -1,7 +1,7 @@
 Summary: Sample Authorization Protocol for X
 Name: libXau
-Version: 1.0.8
-Release: 13%{?dist}
+Version: 1.0.9
+Release: 3%{?dist}
 License: MIT
 Group: System Environment/Libraries
 URL: http://www.x.org
@@ -69,6 +69,21 @@ make check
 %{_mandir}/man3/*.3*
 
 %changelog
+* Wed Jan 29 2020 Fedora Release Engineering <releng@fedoraproject.org> - 1.0.9-3
+- Rebuilt for https://fedoraproject.org/wiki/Fedora_32_Mass_Rebuild
+
+* Thu Jul 25 2019 Fedora Release Engineering <releng@fedoraproject.org> - 1.0.9-2
+- Rebuilt for https://fedoraproject.org/wiki/Fedora_31_Mass_Rebuild
+
+* Sat Feb 16 2019 Dr. Tilmann Bubeck <tilmann@bubecks.de> - 1.0.9-1
+- update to 1.0.9
+
+* Fri Feb 01 2019 Fedora Release Engineering <releng@fedoraproject.org> - 1.0.8-15
+- Rebuilt for https://fedoraproject.org/wiki/Fedora_30_Mass_Rebuild
+
+* Fri Jul 13 2018 Fedora Release Engineering <releng@fedoraproject.org> - 1.0.8-14
+- Rebuilt for https://fedoraproject.org/wiki/Fedora_29_Mass_Rebuild
+
 * Thu Jul 05 2018 Adam Jackson <ajax@redhat.com> - 1.0.8-13
 - Drop useless %%defattr
 
